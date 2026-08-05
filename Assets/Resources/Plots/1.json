@@ -1,0 +1,14 @@
+{
+  "Character": "LeziPanda",
+  "State": "Unknow",
+  "AnimationClip": "Idle",
+  "SceneSprite": "bambooForest_1",
+  "Discourse": "...",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "What's that?",
+      "NextPlot": "2"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "Character": "LeziPanda",
+  "State": "Normal",
+  "AnimationClip": "StepForward",
+  "SceneSprite": "bambooForest_1",
+  "Discourse": "Lezi.",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "Wow! This is so cute",
+      "NextPlot": "3"
+    },
+    {
+      "Choice": 1,
+      "Label": "Why do the panda curse!?",
+      "NextPlot": "3"
+    }
+  ]
+}

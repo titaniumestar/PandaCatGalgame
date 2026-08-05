@@ -1,0 +1,14 @@
+{
+  "Character": "You",
+  "State": "Normal",
+  "AnimationClip": "Idle",
+  "SceneSprite": "bambooForest_0",
+  "Discourse": "(You harvested bamboo in the bamboo forest, and fed it to the panda)",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "...",
+      "NextPlot": "4"
+    }
+  ]
+}

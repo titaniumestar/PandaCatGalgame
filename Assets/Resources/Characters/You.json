@@ -1,0 +1,10 @@
+{
+  "States": [
+    {
+      "State": "Normal",
+      "Name": "You",
+      "SceneSprite": "you_1",
+      "DialogSprite": "you_0"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "CreditType": [
+    {
+      "TypeName": "Creator",
+      "CreditList": [
+        {
+          "Name": "TitaniumeStar",
+          "Username": "titaniumestar(github.com)"
+        }
+      ]
+    },
+    {
+      "TypeName": "Designer",
+      "CreditList": [
+        {
+          "Name": "TitaniumeStar",
+          "Username": "titaniumestar(itch.io)"
+        },
+        {
+          "Name": "GU1D3",
+          "Username": "gu1d3xm(roblox.com)"
+        }
+      ]
+    },
+    {
+      "TypeName": "Programming",
+      "CreditList": [
+        {
+          "Name": "TitaniumeStar",
+          "Username": "ale25889(roblox.com)"
+        }
+      ]
+    },
+    {
+      "TypeName": "Graphics",
+      "CreditList": [
+        {
+          "Name": "GU1D3",
+          "Username": "幸猫（bilibili.com）"
+        }
+      ]
+    },
+    {
+      "TypeName": "Dialog",
+      "CreditList": [
+        {
+          "Name": "GU1D3",
+          "Username": "GU1D3（douyin.com）"
+        }
+      ]
+    }
+  ]
+}

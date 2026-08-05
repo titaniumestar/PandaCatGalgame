@@ -1,0 +1,14 @@
+{
+  "Character": "LeziPanda",
+  "State": "InTheBasket",
+  "AnimationClip": "Idle",
+  "SceneSprite": "livingRoom_0",
+  "Discourse": "(You adopted the panda and brought it home)",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "...",
+      "NextPlot": "5"
+    }
+  ]
+}

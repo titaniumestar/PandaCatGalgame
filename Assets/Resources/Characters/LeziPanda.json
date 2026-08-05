@@ -1,0 +1,22 @@
+{
+  "States": [
+    {
+      "State": "Normal",
+      "Name": "LeziPanda",
+      "SceneSprite": "leziPanda_1",
+      "DialogSprite": "leziPanda_0"
+    },
+    {
+      "State": "InTheBasket",
+      "Name": "LeziPanda",
+      "SceneSprite": "leziPanda_2",
+      "DialogSprite": "leziPanda_0"
+    },
+    {
+      "State": "Unknow",
+      "Name": "???",
+      "SceneSprite": "leziPanda_1",
+      "DialogSprite": "leziPanda_0"
+    }
+  ]
+}

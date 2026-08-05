@@ -1,0 +1,14 @@
+{
+  "Character": "You",
+  "State": "Normal",
+  "AnimationClip": "Idle",
+  "SceneSprite": "bambooForest_1",
+  "Discourse": "(You discover something hiding behind the bamboo)",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "Go to check",
+      "NextPlot": "1"
+    }
+  ]
+}

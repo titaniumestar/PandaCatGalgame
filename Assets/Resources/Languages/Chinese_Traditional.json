@@ -1,0 +1,96 @@
+{
+  "Labels": [
+    {
+      "Key": "Start",
+      "Word": "開始遊戲"
+    },
+    {
+      "Key": "LeziPanda",
+      "Word": "樂子貓熊"
+    },
+    {
+      "Key": "Settings",
+      "Word": "設定"
+    },
+    {
+      "Key": "Credits",
+      "Word": "製作人員名單"
+    },
+    {
+      "Key": "Creator",
+      "Word": "創作者"
+    },
+    {
+      "Key": "TitaniumeStar",
+      "Word": "鈦星"
+    },
+    {
+      "Key": "Designer",
+      "Word": "設計師"
+    },
+    {
+      "Key": "GU1D3",
+      "Word": "幸貓"
+    },
+    {
+      "Key": "Programming",
+      "Word": "程式"
+    },
+    {
+      "Key": "Graphics",
+      "Word": "圖形"
+    },
+    {
+      "Key": "You",
+      "Word": "你"
+    },
+    {
+      "Key": "(You discover something hiding behind the bamboo)",
+      "Word": "（你發現有東西藏在竹子後面）"
+    },
+    {
+      "Key": "Go to check",
+      "Word": "前去查看"
+    },
+    {
+      "Key": "...",
+      "Word": "。。。"
+    },
+    {
+      "Key": "What's that?",
+      "Word": "那是啥？"
+    },
+    {
+      "Key": "???",
+      "Word": "？？？"
+    },
+    {
+      "Key": "Lezi.",
+      "Word": "樂子。"
+    },
+    {
+      "Key": "FUCK YOU",
+      "Word": "去你的"
+    },
+    {
+      "Key": "Endure",
+      "Word": "受著"
+    },
+    {
+      "Key": "",
+      "Word": ""
+    },
+    {
+      "Key": "Start?",
+      "Word": "開始遊戲嗎？"
+    },
+    {
+      "Key": "Yes",
+      "Word": "是的"
+    },
+    {
+      "Key": "Dialog",
+      "Word": "對話"
+    }
+  ]
+}

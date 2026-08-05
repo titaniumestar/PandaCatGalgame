@@ -1,0 +1,14 @@
+{
+  "Character": "You",
+  "State": "Normal",
+  "AnimationClip": "Idle",
+  "SceneSprite": "bambooForest_1",
+  "Discourse": "I want to adopt this panda!",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "...",
+      "NextPlot": "4"
+    }
+  ]
+}

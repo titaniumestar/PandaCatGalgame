@@ -1,0 +1,29 @@
+{
+  "Character": "LeziPanda",
+  "State": "InTheBasket",
+  "AnimationClip": "Idle",
+  "SceneSprite": "livingRoom_0",
+  "Discourse": "My stomach is rumbling like thunder",
+  "Choices": [
+    {
+      "Choice": 0,
+      "Label": "Take him to bamboo forest to harvesting bamboo",
+      "NextPlot": "6"
+    },
+    {
+      "Choice": 1,
+      "Label": "Why do the panda curse!?",
+      "NextPlot": "3"
+    },
+    {
+      "Choice": 2,
+      "Label": "Why do the panda curse!?",
+      "NextPlot": "3"
+    },
+    {
+      "Choice": 3,
+      "Label": "Why do the panda curse!?",
+      "NextPlot": "3"
+    }
+  ]
+}
